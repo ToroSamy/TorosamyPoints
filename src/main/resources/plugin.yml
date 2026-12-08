@@ -1,0 +1,9 @@
+name: TorosamyPoints
+main: net.torosamy.torosamyPoints.TorosamyPoints
+version: '${project.version}'
+author: '${plugin.yml.author}'
+website: '${plugin.yml.website}'
+api-version: '${plugin.yml.api}'
+softdepend: [PlaceholderAPI]
+depend:
+  - TorosamyCore

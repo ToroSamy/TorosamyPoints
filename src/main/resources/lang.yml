@@ -1,0 +1,21 @@
+load-userdata-message: "&b[服务器娘]&a插件 &eTorosamyPoints &a成功加载 &e%amount% &a个玩家数据喵~"
+reload-message: "&b[服务器娘]&a插件 &eTorosamyPoints &a重载成功喵~"
+
+# 查询
+lookup-points: '&b[服务器娘]&a玩家 &e%player_name%&a 当前拥有 &e%amount%&a 点券'
+
+# 给予
+economy-give: "&b[服务器娘]&a成功将 &e%amount%&a 点券添加到玩家 &e%player_name%&a 账户中。目前点券: &e%now_amount%"
+economy-been-give: "&b[服务器娘]&a成功收到 &e%amount%&a 点券。您目前点券: &e%now_amount%"
+
+# 扣除
+economy-min-limit: "&b[服务器娘]&c玩家 &e%player_name% &c所能持有的点券最低为: &e0"
+economy-take: "&b[服务器娘]&a成功从玩家 &e%player_name% &a账户中扣除 &e%amount% &a点券。目前点券: &e%now_amount%"
+economy-been-take: "&b[服务器娘]&a管理员扣除了您 &e%amount% &a点券。目前点券: &e%now_amount%"
+
+help:
+  - '&6&lTorosamyPoints &7- 整数点券经济'
+  - '&8 » &b/points give <玩家> <数量> &7- 给予点券'
+  - '&8 » &b/points take <玩家> <数量> &7- 扣除点券'
+  - '&8 » &b/points look [玩家] &7- 查看点券余额'
+  - '&8 » &b/points reload &7- 重载配置文件'
